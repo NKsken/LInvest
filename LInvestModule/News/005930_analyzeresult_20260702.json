@@ -1,0 +1,700 @@
+{
+    "code": "005930",
+    "positive_count": 10,
+    "negative_count": 90,
+    "details": [
+        {
+            "date": "2026-07-02",
+            "title": "'메타 충격' 삼전닉스 낙폭 확대…코스피 4% 하락, 7900선 등락[장중시황...",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009037373?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자 VC, 미국 AI 스타트업 옥스믹 투자 주도",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4423085"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "충남에 첨단산업 202조원 투자…HBM·AI 데이터센터 거점 만든다",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009037293?sid=102"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼전닉스·소부장 동반 약세…코스닥도 5% 급락 매도 사이드카(종합)",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009037263?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[서울데이터랩]코스피 거래상위 종목 혼조…삼호개발·진흥기업 급등, ...",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657826?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[서울데이터랩]코스피 시총상위주 장중 혼조…반도체 급락에 금융·방산...",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657820?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "코스피·코스닥 급락…8000·900선 내주고 나란히 사이드카",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320841?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[르포] \"상담 대기만 30분\"…삼성 감사 페스티벌 막바지 흥행",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "http://www.newsprime.co.kr/news/article.html?no=738858"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "“애플, 中CXMT 이어 YMTC와도 메모리 칩 구매 협상”",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320824?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성, 충청권 첨단산업에 140조원 투입…초격차 소재·부품 거점 조성 추...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://www.nspna.com/news/?mode=view&newsid=819043"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "상위 1%, 급락장에 ‘삼전닉스’ 집중 매수 [주식 초고수는 지금]",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637436?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "심상필 대표 “반도체 장비 개발 AI로 혁신”…세메스 포럼 개최",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637435?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성·SK, 충청에 310조원 투입…“글로벌 반도체·AI 거점 만들겠다”",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637426?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성·SK하이닉스·셀트리온 등 충청에 392조원 푼다",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "http://www.newsprime.co.kr/news/article.html?no=738849"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[특징주] 외국인, 삼성전자·삼성중공업 팔고…기관, BNK금융지주·KB금...",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://www.newstnt.com/news/articleView.html?idxno=708654"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "AI시대에 선제 대응하는 반도체 투자",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637423?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼전닉스 급락에도 순환매 낙폭 축소…코스피 8100선 회복[장중시황]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036994?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성, 충청에 140조 투자…이재용 “AI 시대, 소재·부품 ‘초격차’ 글...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637422?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "이청 삼성D 사장 \"충청권 140조원 투자…소재·부품 미래 실현\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "http://www.newsprime.co.kr/news/article.html?no=738837"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자, ‘감사 페스티벌’ 5일 종료…온누리 신청은 9월까지",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637410?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "AI 거품론 재발에 한국 등 亞반도체주 급락…日키옥시아 12% ↓",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036805?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "\"애플 '블랙리스트' 中반도체 구입 추진…백악관 설득 중\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036759?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "이재용 \"AI 시대 미래 승패, 소재·부품에 달려 있어\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "http://www.newsprime.co.kr/news/article.html?no=738826"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자, 장애인용 TV 7년 연속 공급…3.5만대 무상공급",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637383?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성 \"충청권에 140조원 투자…초격차 소재 부품 중심지 육성\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036695?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성, 충청권 ‘140조’ 투자 선언…“소재·부품 충청에서 실현”",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637368?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "이재용 “삼성 성패 충청권 소재·부품에 달려 있어”",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637365?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자 ‘감사 페스티벌’ 5일 종료…삼성스토어 방문객 수 75% 이상 ...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://www.inthenews.co.kr/news/article.html?no=88826"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "반도체주 급락에도 “하닉·스퀘어 더 간다” [줍줍리포트]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637352?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자, 7년 연속 ‘시각·청각 장애인용 TV 무상보급 사업’ 공급자...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://www.inthenews.co.kr/news/article.html?no=88829"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "빅쇼트 버리 “800조 투자, 끝의 시작”…AI 버블 붕괴 경고",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637345?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성, 1.4나노 승부수…양자컴퓨팅으로 ‘연산 병목’ 푼다",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637346?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성·SK 800조 반도체 클러스터…광주 후보지 2곳 압축",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637343?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "AI 은행원이 하루 80명 응대…신한, 6523억 절감",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637342?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "“반도체만 오르는 장 끝”…조선·방산 순환매 온다",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637344?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "美반도체 '메타 충격'…국내 반도체 소부장 동반 급락[핫종목]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036496?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "(특징주)삼성전자, 미 반도체 쇼크에 급락…30만원선 하회",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "http://www.newstomato.com/ReadNews.aspx?no=1305894&inflow=N"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "마이클 버리 \"삼전닉스 대규모 투자, 끝의 시작\"…AI 관련주 공매도 확...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320592?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "코스피 6% 급락 매도 사이드카…장중 7800선 붕괴[개장시황]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036429?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "코스피 5% 넘게 급락…8000선 붕괴에 매도 사이드카",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320561?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "'삼전닉스' 급락에 코스피 7800선 6% 하락…매도 사이드카 발동",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036367?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "6% 약세에 '30만전자' 붕괴…SK하닉 7% 급락[핫종목]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036342?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "코스피, 6%대 급락에 매도 사이드카 [마켓시그널]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637301?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자, 7년 연속 시각∙청각 장애인용 TV 무상보급…3만5000대 공급",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036303?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자, '국민감사제' 행사 이후 삼성스토어 방문객 평균 75%↑",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036271?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성 초기업노조 “메가프로젝트, 노조도 같이 협의하자”",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637283?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "메타發 한파에 프리마켓서 삼전닉스 급락 [마켓시그널]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637284?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "美 반도체 급락…프리마켓서 삼성전자 4%, SK하이닉스 5% 하락",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036178?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[아시아 특징주] SK하이닉스 좇는 홍콩 레버리지 ETF…거꾸로 주가 좌우...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://www.newspim.com/news/view/20260702000045"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "800兆 광주 반도체 팹, 입지 선정 속도낸다…첨단3지구 등 유력",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637259?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "반도체 최대 수출에도 삼전닉스 '털썩'…피크 아웃 우려 vs 매수 기회",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036054?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "800조 반도체 프로젝트…웃는 건설사는 따로 있다",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009036016?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[종목분석] 삼성전자 목표가 50만원…HBM4 반영",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://www.topstarnews.net/news/articleView.html?idxno=16119736"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼전닉스 ‘반도체 시뮬레이션 영업’ 정조준하는 엔비디아",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637126?sid=105"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[단독]나노 넘어 옹스트롬급 4년 내 개발…초미세 공정도 초격차",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637117?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성·SK 800조 광주팹, 첨단3지구·軍공항 낙점 ‘눈앞’",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637099?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "“반도체 올인은 위험…전력·냉각 등 ‘AI 병목’서 기회 찾아야” [머...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637097?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[단독]삼성, 반도체 공정에 양자컴 심는다",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637092?sid=105"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "‘15%룰’ 넘긴 NXT…“반도체 랠리에 착시”",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004637086?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "케어랩스, 아마존·토스뱅크·쿠팡 출신 'C레벨' 임원 영입...헬스케어 ...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320254?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "외국인 1.7조 '팔자'에 반도체주 급락…코스피 8300선 후퇴",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "http://www.newstomato.com/ReadNews.aspx?no=1305840&inflow=N"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성 로봇단장 “AI 시대, 제어·로봇 연구 중요성 커져”",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320189?sid=105"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[서울데이터랩]마감 직후 인기 검색 종목 20選",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657543?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[마감시황] 코스피, 외국인 매도에 8,303.41 마감…삼성전자 5%대 하락",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657544?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼전 5% 빠져도 코스피 8300선 방어…전력·방산 순환매[시황종합]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009035484?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼전닉스 \"흔들\" 코스피 \"휘청\"…'30살' 코스닥은 1%대 강세[마감]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320166?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "민선9기 대전·충남호 1일 출항…기대속 우려도",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320094?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[르포] '셔세권' 동탄 규제 첫날…실거주 수요는 그대로",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009035089?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "팹 완공에 5~6년…메모리 초호황 그때까지 이어질까",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "http://www.newstomato.com/ReadNews.aspx?no=1305796&inflow=N"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "생일에 체면 차린 코스닥…삼전닉스 약세에 코스피는 '뚝'",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320032?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "원화, 17년 만에 최저 수준…외국인 '셀 코리아' 8일째",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006320020?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "산업부, 年 수출 1조달러 자신감…어디서 핑크빛 봤나",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4422854"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "\"韓은 美 SMR 산업의 '파운드리'…원전 르네상스 좌우할 것\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006319952?sid=104"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자 노조 \"메가프로젝트, 노사정 협의 제안\"",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4422851"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[서울데이터랩]코스피 거래상위 종목 장중 강세…전선·건설주 급등, 삼...",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657428?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "태평양, 국내 로펌 최초 글로벌 리걸 AI '하비' 전사 도입",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/018/0006319898?sid=102"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[서울데이터랩]시총 상위주 장중 약세 우세…삼성전자 4%대 하락, 한화에...",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657424?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "무디스 \"삼성전자·SK하이닉스 대규모 투자, 장기 경쟁력 크게 강화\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4422828"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "최태원·조정식 회동…“국회·경제계 상시 소통”",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636892?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[특징주] 외국인 '대원전선', 기관 '이수페타시스' 주목…삼성전자는 '...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://www.newstnt.com/news/articleView.html?idxno=708453"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼전 5%, 하닉 4% 급락 …코스피 3% 약세 8200선 밑으로[장중시황]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009034169?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "SK하이닉스, '메가프로젝트' 반영해 ADR 증권신고서 정정 제출",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009034132?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "엔비디아·테슬라 이어 캐터필러까지… 마이클 버리, AI 인프라株 공매...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "http://www.impacton.net/news/articleView.html?idxno=19439"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "“4나노 생산라인 이미 꽉 찼다” …삼성, 메모리 이어 파운드리도 훈풍",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636851?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "유진투자증권, ‘삼성전자 VS SK하이닉스 수익률 대결 이벤트’",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636847?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성, 언팩 앞두고 '새 라인업' 예고…'와이드' 형태 암시",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "http://www.newsprime.co.kr/news/article.html?no=738633"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "마이클 버리 \"韓메모리 숏\"…대규모 투자계획 겨냥 \"끝의 시작\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009033760?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성전자, tvN '내일도 출근!' 제작 지원…AI 가전 소비자 접점 확대",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009033750?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "서울 청년주택 7.4만가구 공급…대학생 원룸 1만실 신설",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636820?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "엔화가치 40년 만에 최저…“165엔 간다” 전망도",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636824?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "서울 집은 없는데 사람은 몰린다…공급 절벽 현실화",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636826?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "한국도 일본도 AI 로봇 올인…100조 투자 경쟁 시작",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636821?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "전문가들 “환율 1600원 갈 수도”…달러 초강세 경고",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636822?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성·SK, 서남권에 AI 데이터센터 90조 투자",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636823?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "삼성, 차기 폴더블폰 티저 공개…와이드폴드 출시 공식화",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/011/0004636811?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "반도체 성과급 백지화?…정부 \"사실 아냐…유포에 강력 대처\"",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009033587?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "'삼전닉스 1% 약세' 코스피 약보합…코스닥 2% 강세[개장시황]",
+            "sentiment": "악재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/421/0009033564?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[서울데이터랩]개장 직후 인기 검색 종목 20選",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657341?sid=101"
+        },
+        {
+            "date": "2026-07-02",
+            "title": "[서울데이터랩]코스피, 장 초반 8556.73 기록하며 0.95% 상승…기관 순매...",
+            "sentiment": "호재",
+            "reason": "이유 없음",
+            "link": "https://n.news.naver.com/mnews/article/081/0003657342?sid=101"
+        }
+    ]
+}
