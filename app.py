@@ -2,6 +2,10 @@ import pandas as pd
 import numpy as np
 import threading
 import asyncio
+import glob
+import os
+import json
+import ollama
 from News import NewsManager
 from KIS_API import KISApi
 from list import list_request
@@ -370,7 +374,51 @@ def get_wishlist_info():
                 'change_rate': change_rate
         })
     return jsonify(result)
+
+@app.route('/api/predict_reason/<code>', methods=['GET'])
+def get_predict_reason(code):
+    # 1. 해당 종목의 가장 최근 뉴스 분석 결과 파일 찾기
+    search_pattern = f"LInvestModule/News/{code}_analyzeresult_*.json"
+    files = glob.glob(search_pattern)
     
+    if not files:
+        return jsonify({"summary": "최근 수집된 뉴스 데이터가 없어 이유를 분석할 수 없습니다."}), 404
+    
+    # 가장 최근에 수정된 파일 선택
+    latest_file = max(files, key=os.path.getctime)
+    
+    try:
+        with open(latest_file, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        
+        details = data.get("details", [])
+        # '이유 없음'을 제외한 실제 이유들만 수집
+        reasons = [item.get("reason") for item in details if item.get("reason") and item.get("reason") != "이유 없음"]
+        
+        if not reasons:
+            return jsonify({"summary": "최근 뉴스는 있으나, 뚜렷한 상승/하락 이유를 감지하지 못했습니다."})
+        
+        # 2. 토큰 절약 및 빠른 요약을 위해 최신 15개 이유 정도만 추림
+        reasons_text = "\n- ".join(reasons[:15])
+        
+        # 3. Ollama 프롬프트 구성
+        prompt = (
+            f"다음은 종목코드 {code}에 대한 최근 뉴스의 주요 내용들입니다:\n- {reasons_text}\n\n"
+            "이 내용들을 종합하여, 3줄 이내로 명확하고 간결하게 요약해 주세요. 친절한 전문가의 말투로 작성해 주세요."
+        )
+        
+        # 4. Ollama를 통해 요약본 생성 (모델명 'llama3'는 현재 사용 중인 모델 이름으로 맞춰주세요)
+        response = ollama.chat(model='Gemma4:E4B', messages=[
+            {"role": "system", "content": "당신은 핵심만 짚어주는 날카로운 금융 분석가입니다."},
+            {"role": "user", "content": prompt}
+        ])
+        
+        summary_text = response['message']['content']
+        return jsonify({"summary": summary_text})
+        
+    except Exception as e:
+        print(f"이유 요약 중 에러 발생: {e}")
+        return jsonify({"summary": "예측 이유를 생성하는 중 서버에서 오류가 발생했습니다."}), 500
     
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=False)

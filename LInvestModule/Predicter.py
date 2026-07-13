@@ -71,7 +71,11 @@ class Fitter():
             df = df.sort_values('Date').reset_index(drop=True)
             df['Diff'] = df['Diff'].astype(str).str.replace(' ', '').astype(float)
 
-            dfx = df[['Pos', 'Neg']].to_numpy()
+            # 데이터프레임에서 호재, 악재를 전체에서 호재의 비율로 변환
+            Ratio = df['Pos'] / (df['Pos'] + df['Neg'])
+
+            # 데이터 준비
+            dfx = Ratio.to_numpy().reshape(-1, 1)
             dfy = df[['Diff']].to_numpy()
 
             x_train, y_train = self.create_sequences(dfx, dfy, window_size)

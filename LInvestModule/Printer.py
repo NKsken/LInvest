@@ -26,7 +26,7 @@ class Print:
         code : 종목코드
         """
         sample_number = 1
-        dataframe_number = 2
+        dataframe_number = 1  # 호재, 악재 비율만 사용하므로 1로 설정
         # 모델 열기
         file_name = os.path.join(self.Folder_name, f"{code}.keras")
 
@@ -55,8 +55,9 @@ class Print:
                     with open(file_path, 'r', encoding='utf-8') as f:
                         data = json.load(f)
                         current_data = [data['positive_count'], data['negative_count']]
-                        all_data.append(current_data)
-                        last_valid_data = current_data  # 유효한 데이터 갱신
+                        Ratio_data = current_data[0] / (current_data[0] + current_data[1])
+                        all_data.append(Ratio_data)
+                        last_valid_data = Ratio_data  # 유효한 데이터 갱신
                 else:
                     if last_valid_data is not None:
                         all_data.append(last_valid_data)

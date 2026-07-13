@@ -65,6 +65,7 @@ class NewsCollector:
             {{
                 "date": "YYYY-MM-DD",
                 "sentiment": "호재",
+                "reason": "그렇게 판단한 이유"
             }}
 
             검색결과:

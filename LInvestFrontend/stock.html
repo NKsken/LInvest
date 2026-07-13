@@ -95,9 +95,21 @@
                             <button onclick="runPrediction('{{ code }}')" class="tab-btn active" style="margin-top: 10px;">
                                 예측
                             </button>
+                        </div> <div style="text-align: center; margin-top: 15px;">
+                            <button id="predictReasonBtn" class="reasonBtn" style="display: none;">예측 이유 보기</button>
+                        </div>
+
+                        <div id="reasonModal" class="modal">
+                            <div class="modal-content">
+                                <span class="close-btn">&times;</span>
+                                <h2 class="modal-title">예측 이유 요약</h2>
+                                <hr style="border: 0; border-top: 1px solid var(--border); margin: 15px 0;">
+                                <div id="reasonText" style="line-height: 1.6;">
+                                    이유를 불러오는 중이에요...
+                                </div>
+                            </div>
                         </div>
                     </div>
-
                     <div class = 'news'>
                         <div class='news-container'>
                             <div class="tab-menu">

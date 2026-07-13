@@ -40,14 +40,19 @@ function renderPredictionUI(stockCode, diff, isUp) {
                 어제 종가보다 <span style="font-weight:bold; color:${targetColor}">${isUp ? '+' : ''}${diff.toFixed(2)}%</span>로 예측되어<br>
                 <span style="font-weight:bold; color:${targetColor}">${wonDiffFormatted}원</span> ${actionText}것 같아요
             </p>
-            <button onclick="runPrediction('${stockCode}')" class="tab-btn active" style="margin-top: 15px;">재분석</button>
         </div>
     `;
+
+    const reasonBtn = document.getElementById("predictReasonBtn");
+    if (reasonBtn) {
+        reasonBtn.style.display = "inline-block"; // 숨겨둔 버튼을 화면에 표시
+    }
 }
 
 async function runPrediction(stockCode) {
     const statusContainer = document.getElementById('predict-status');
     const gaugeBar = document.getElementById('gauge-bar');
+    const reasonBtn = document.getElementsByClassName('reasonBtn')[0];
     
     if (!statusContainer || !gaugeBar) return;
 
@@ -94,3 +99,44 @@ async function runPrediction(stockCode) {
         `;
     }
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+    const reasonBtn = document.getElementById("predictReasonBtn");
+    const reasonModal = document.getElementById("reasonModal");
+    const closeBtn = document.querySelector(".close-btn");
+    const reasonText = document.getElementById("reasonText");
+
+    // 예측 버튼을 누르고 예측이 끝났다고 가정할 때 버튼을 보이게 하는 예시
+    // (실제 예측 성공 로직(fetch then) 내부에 넣어주세요)
+    // reasonBtn.style.display = "inline-block"; 
+
+    // 버튼 클릭 시 팝업 열기 및 API 호출
+    reasonBtn.addEventListener("click", async () => {
+        reasonModal.style.display = "block";
+        reasonText.innerHTML = "최근 뉴스 데이터를 분석하여 이유를 요약 중입니다... <br>(이 작업은 수 초 정도 걸릴 수 있습니다.)";
+
+        try {
+            // STOCK_CODE는 stock.html에 정의된 전역 변수를 사용
+            const response = await fetch(`/api/predict_reason/${STOCK_CODE}`);
+            if (!response.ok) throw new Error("서버 응답 오류");
+            
+            const data = await response.json();
+	    reasonText.innerHTML = data.summary.replace(/\*\*/g, '').replace(/\n/g, '<br>');
+        } catch (error) {
+            reasonText.innerHTML = "예측 이유를 불러오는 데 실패했습니다. ";
+            console.error(error);
+        }
+    });
+
+    // 닫기 버튼(X) 클릭 시 모달 닫기
+    closeBtn.addEventListener("click", () => {
+        reasonModal.style.display = "none";
+    });
+
+    // 모달 바깥의 어두운 배경 클릭 시 닫기
+    window.addEventListener("click", (event) => {
+        if (event.target === reasonModal) {
+            reasonModal.style.display = "none";
+        }
+    });
+});
